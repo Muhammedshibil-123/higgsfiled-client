@@ -1,0 +1,5 @@
+1. Close the black START-STUDIO window if it is open.
+2. Copy everything in this folder INTO Downloads\ads\client\higgsfield-studio
+   and choose "Replace the files in the destination".
+3. Double-click START-STUDIO.bat again and open http://localhost:3000
+4. For Claude: see mcp\README.md
